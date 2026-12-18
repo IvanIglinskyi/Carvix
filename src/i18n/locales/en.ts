@@ -41,6 +41,14 @@ export const en: Messages = {
   diagnostics: {
     title: 'Diagnostics',
     notConnectedTitle: 'Adapter not connected',
+    stored: 'Stored codes',
+    pending: 'Pending codes',
+    noStoredCodes: 'No stored codes',
+    noPendingCodes: 'No pending codes',
+    codesNote: 'Code descriptions are not loaded yet. Check the code itself, not a description.',
+    scanFailed: 'Could not read codes',
+    frameError: 'The vehicle response was damaged',
+    malformed: 'Unexpected vehicle response',
     notConnectedBody:
       'Diagnostics become available once an adapter is connected. Vehicle data is currently unavailable.',
   },
