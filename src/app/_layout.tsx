@@ -19,6 +19,7 @@ export default function RootLayout() {
         }}
       >
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="vehicle/[id]" options={{ headerShown: false, presentation: 'modal' }} />
         <Stack.Screen
           name="simulator"
           options={{
